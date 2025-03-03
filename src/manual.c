@@ -1317,7 +1317,7 @@ skip_search:
 			{
 				for (unsigned i = manualpos + 1; i < ManualLines; i++)
 				{
-					if (manual[i][1] == 8)
+					if (!isspace(manual[i][0]))
 					{
 						manualpos = i;
 						break;
@@ -1328,9 +1328,9 @@ skip_search:
 			if ((key == keys.prevnode_1) ||
 					(key == keys.prevnode_2))
 			{
-				for (unsigned i = manualpos - 1; i > 0; i--)
+				for (unsigned i = (manualpos ? manualpos - 1 : 0); i > 0; i--)
 				{
-					if (manual[i][1] == 8)
+					if (!isspace(manual[i][0]))
 					{
 						manualpos = i;
 						break;
