@@ -759,6 +759,7 @@ openinfo(char *filename, int number)
 #define BUF_LEN 1024
 	char *buf = xmalloc(BUF_LEN);	/* holds local copy of filename */
 	char *bufend;			/* points at the trailing 0 of initial name */
+	struct stat sbuf;
 	char command[1128];		/* holds command to evaluate for decompression of file */
 	int i, j;
 	char *tmpfilename;
@@ -822,7 +823,9 @@ openinfo(char *filename, int number)
 		for (j = 0; j < SuffixesNumber; j++)	/* go through all suffixes */
 		{
 			strcat(buf, suffixes[j].suffix);
-			if ((id = fopen(buf, "r")) != NULL)
+			if (stat(buf, &sbuf) != 0)
+				sbuf.st_mode = S_IFMT;
+			if (S_ISREG(sbuf.st_mode) && (id = fopen(buf, "r")) != NULL)
 			{
 				fclose(id);
 				clearfilenameprefix();
