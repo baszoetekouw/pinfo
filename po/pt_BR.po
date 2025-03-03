@@ -1,23 +1,23 @@
-# translation of pinfo
+# pinfo brazilian portuguese translation.
 # Copyright (C) 2006 Przemek Borys <pborys@dione.ids.pl>,
 # Bas Zoetekouw <bas@debian.org>, Nathanael Nerode <neroden@gcc.gnu.org>
 # This file is distributed under the same license as the pinfo package.
 # Felipe Augusto van de Wiel (faw) <felipe@cathedrallabs.org>, 2006.
+# Paulo Henrique de Lima Santana (phls) <phls@debian.org>, 2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: pinfo\n"
+"Project-Id-Version: pinfo_0.6.13-1.4\n"
 "Report-Msgid-Bugs-To: pinfo-devel@lists.alioth.debian.org\n"
 "POT-Creation-Date: 2019-02-06 13:30+0100\n"
-"PO-Revision-Date: 2006-01-06 02:05-0200\n"
-"Last-Translator: Felipe Augusto van de Wiel (faw) <felipe@cathedrallabs."
-"org>\n"
+"PO-Revision-Date: 2025-02-21 14:57-0300\n"
+"Last-Translator: Paulo Henrique de Lima Santana (phls) <phls@debian.org>\n"
 "Language-Team: l10n portuguese <debian-l10n-portuguese@lists.debian.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"pt_BR utf-8\n"
+"X-Generator: Poedit 3.5\n"
 
 #: src/filehandling_functions.c:491 src/filehandling_functions.c:498
 #, c-format
@@ -37,21 +37,20 @@ msgstr "Procura pela tabela de etiquetas concluída\n"
 #: src/filehandling_functions.c:708
 #, c-format
 msgid "Error while reading file '%s'"
-msgstr ""
+msgstr "Erro ao ler o arquivo '%s'"
 
 #: src/filehandling_functions.c:1129
-#, fuzzy
 msgid "Can't open file"
-msgstr "Não foi possível abrir o arquivo de configuração!\n"
+msgstr "Não foi possível abrir o arquivo"
 
 #: src/filehandling_functions.c:1130 src/pinfo.c:426
 msgid "press a key to continue"
 msgstr "pressione uma tecla para continuar"
 
 #: src/filehandling_functions.c:1248
-#, fuzzy, c-format
+#, c-format
 msgid "Error: could not open info file part"
-msgstr "Erro: não foi possível abrir o arquivo info\n"
+msgstr "Erro: não foi possível abrir parte do arquivo de informações"
 
 #: src/mainfunction.c:168 src/manual.c:1005
 msgid "Are you sure you want to print?"
@@ -173,7 +172,7 @@ msgstr "Memória virtual exaurida\n"
 #: src/utils.c:214
 #, c-format
 msgid "Failed to execute command '%s': %i"
-msgstr ""
+msgstr "Falha ao executar o comando '%s': %i"
 
 #: src/utils.c:254
 #, c-format
@@ -193,9 +192,9 @@ msgid "no"
 msgstr "não"
 
 #: src/utils.c:861
-#, fuzzy, c-format
+#, c-format
 msgid "Couldn't open temporary file\n"
-msgstr "Não foi possível abrir o arquivo de configuração!\n"
+msgstr "Não foi possível abrir o arquivo temporário\n"
 
 #: src/video.c:59
 msgid "File:"
@@ -219,7 +218,7 @@ msgstr "Acima:"
 
 #: src/video.c:297
 msgid "Warning: matched empty string"
-msgstr ""
+msgstr "Aviso: string vazia encontrada"
 
 #: src/pinfo.c:110 src/pinfo.c:195
 #, c-format
@@ -342,4 +341,4 @@ msgstr ""
 #: src/pinfo.c:694
 #, c-format
 msgid "Unable to drop root privileges: %s"
-msgstr ""
+msgstr "Não é possível remover privilégios de root: %s"
