@@ -135,13 +135,11 @@ finddot(char *str, int mynote)
 	}
 	end[0] = strchr(str, '.');	/* nodename entry may end with dot, comma */
 	end[1] = strchr(str, ',');	/* tabulation, or newline */
+	end[2] = strchr(str, '\n');
 	if (!mynote)
-	{
-		end[2] = strchr(str, '\t');
-		end[3] = strchr(str, '\n');
-	}
+		end[3] = strchr(str, '\t');
 	else
-		mynote = 2;
+		mynote = 3;
 	if (end[0])
 		closest = end[0];
 	else if (end[1])
