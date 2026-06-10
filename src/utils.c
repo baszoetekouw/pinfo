@@ -212,7 +212,7 @@ xsystem(const char *command)
 	int result = system_check(command);
 	if (result!=0)
 	{
-		printf(_("Failed to execute command '%s': %i"), command, result);
+		printf(_("Failed to execute command '%s': %i\n"), command, result);
 		exit(2);
 	}
 }
